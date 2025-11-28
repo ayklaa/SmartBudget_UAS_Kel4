@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "210633409534",
+    "project_id": "uas-prak-pm",
+    "storage_bucket": "uas-prak-pm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210633409534:android:3c3e285082747ac8f8b6af",
+        "android_client_info": {
+          "package_name": "com.f52123093.smartbudget"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNmxz739C3KquR_lgdhU0Fd-3w1nxg_a8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#c7b9f0</color>
+    <color name="bgfrag">#F8F6FF</color>
+    <color name="purple">#C61EF8FF</color>
+    C61EF8FF
+</resources>
